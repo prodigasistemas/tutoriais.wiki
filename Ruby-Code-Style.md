@@ -1,4 +1,4 @@
-# Ruby code style seguido pela Pródiga
+# Pródiga Ruby Code Style
 
 #### Use 2 espaços para identação, nunca tabs.
 #### Use espaços em torno de operadores, pontos, vírgulas, ponto e vírgula e em torno de {}.
